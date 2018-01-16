@@ -1,6 +1,3 @@
-The Books
-=========
-
 The readings used by this study group are a careful selection of different chapters from the following books:
 
 * `Design Patterns Elements of Reusable Object-Oriented Software`_
