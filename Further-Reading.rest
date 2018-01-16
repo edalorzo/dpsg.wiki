@@ -1,0 +1,55 @@
+Further Readings
+================
+
+A selection of web sites where members of the group can continue their learning journey.
+
+Design Patterns Catalogs
+^^^^^^^^^^^^^^^^^^^^^^^^
+
+`SourceMaking`_:
+ Website specialized in design patterns, anti-patterns, refactoring and UML.
+
+`Catalog of Patterns of Enterprise Application Architecture`_:
+ Martin Fowler awesome catalog of enterprise application patterns.
+
+`Enterprise Integration Patterns`_:
+ Great catalog of patterns to create messaged-based systems.
+
+`Workflow Patterns`_:
+ A catalog of workflow orchestration patterns.
+
+Object-Oriented Programming 101: Must Reads
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+`Principles of Object Oriented Design`_:
+ Website containing dozens of references to other excellent papers on well known design techniques, principles and patterns.
+
+`Type, Data Abstraction and Polymorphism`_:
+ Best explanation ever on polymorphism and type systems by the great type theorist Luca Cardeli.
+
+`Encapsulation and Inheritance`_:
+ Best explanation ever on the true meaning of encapsulation by the great Alan Snyder.
+
+`Abstraction vs Information Hiding vs Encapsulation`_:
+ Great article that delves into the semantic similarities and differences of these three fundamental concepts.
+
+Other Interesting Readings
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+`Teach Yourself Programming in Ten Years`_:
+ Peter Norving with a compelling argument about how it takes time and effort to become really good at programming.
+
+`Non-software Examples of Design Patterns`_:
+ Interesting examples of design patterns used in ordinary, real life situations.
+
+
+.. _SourceMaking: https://sourcemaking.com
+.. _Catalog of Patterns of Enterprise Application Architecture: https://martinfowler.com/eaaCatalog/
+.. _Enterprise Integration Patterns: http://www.enterpriseintegrationpatterns.com/patterns/messaging/
+.. _Workflow Patterns: http://workflowpatterns.com
+.. _Principles of Object Oriented Design: http://www.butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod
+.. _Type, Data Abstraction and Polymorphism: https://drive.google.com/file/d/0Bxed3Yafe-7xRkJMOGR3UGdIZG8/view
+.. _Encapsulation and Inheritance: https://drive.google.com/file/d/0Bxed3Yafe-7xeWFqeEZXNHljM1U/view
+.. _Abstraction vs Information Hiding vs Encapsulation: http://www.tonymarston.co.uk/php-mysql/abstraction.txt
+.. _Teach Yourself Programming in Ten Years: https://drive.google.com/file/d/0Bxed3Yafe-7xQ05oNDVBX0ZTQms/view
+.. _Non-software Examples of Design Patterns: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.106.8473&rep=rep1&type=pdf
