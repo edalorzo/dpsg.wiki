@@ -1,6 +1,3 @@
-Further Readings
-================
-
 A selection of web sites where members of the group can continue their learning journey.
 
 Design Patterns Catalogs
