@@ -1,10 +1,10 @@
-“Define the skeleton of an algorithm in an operation, deferring some steps to subclasses. Template Method lets subclasses redefine certain steps of an algorithm without changing the algorithm’s structure.
+Define the skeleton of an algorithm in an operation, deferring some steps to subclasses. Template Method lets subclasses redefine certain steps of an algorithm without changing the algorithm’s structure.
 
-Readings
---------
+Required Readings
+-----------------
 
-* Template Method, `Head First Design Patterns`_, Chapter 8, pages 283-321 
-* Template Method, `Design Patterns Elements of Reusable Object-Oriented Software`_, pages 325-330
+* `Head First Design Patterns`_, Template Method, Chapter 8, pages 283-321 
+* `Design Patterns Elements of Reusable Object-Oriented Software`_, Template Method, pages 325-330
 
 Questions
 ---------
@@ -35,8 +35,8 @@ Questions
 Optional Readings
 -----------------
 
-* Form Template Method, `Refactoring to Patterns`_, pages 205-213
-* Design for Inheritance or Else Prohibit it, `Effective Java`_, Item 19, pages 93-98.
+* `Refactoring to Patterns`_, Form Template Method, pages 205-213
+* `Effective Java`_, Design for Inheritance or Else Prohibit it, Item 19, pages 93-98.
 * `Liskov Substitution Principle <https://en.wikipedia.org/wiki/Liskov_substitution_principle>`_
 * `Open/Close Principle <https://www2.cs.duke.edu/courses/fall07/cps108/papers/ocp.pdf>`_
 
