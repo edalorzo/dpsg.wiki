@@ -35,9 +35,12 @@ Questions
 Optional Readings
 -----------------
 
-* Form Template Method, Refactoring to Patterns, pages 205-213
-* Design for Inheritance or Else Prohibit it, Effective Java, Item 19, pages 93-98.
-* Liskov Substitution Principle
-* Open/Close Principle
+* Form Template Method, `Refactoring to Patterns`_, pages 205-213
+* Design for Inheritance or Else Prohibit it, `Effective Java`_, Item 19, pages 93-98.
+* `Liskov Substitution Principle <https://en.wikipedia.org/wiki/Liskov_substitution_principle>`_
+* `Open/Close Principle <https://www2.cs.duke.edu/courses/fall07/cps108/papers/ocp.pdf>`_
 
-
+.. _Design Patterns Elements of Reusable Object-Oriented Software: http://my.safaribooksonline.com/book/software-engineering-and-development/patterns/0201633612
+.. _Head First Design Patterns: http://my.safaribooksonline.com/book/software-engineering-and-development/patterns/0596007124
+.. _Effective Java: http://my.safaribooksonline.com/book/programming/java/9780134686097
+.. _Refactoring to Patterns: http://my.safaribooksonline.com/book/software-engineering-and-development/refactoring/0321213351
