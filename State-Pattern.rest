@@ -24,13 +24,6 @@ Optional Readings
 * `Refactoring to Patterns`_, Replace State-Altering Conditionals with State, page 166-190
 * `Refactoring Improving the Design of Existing Code`_, Replace Type Code with State/Strategy, page 227-231
 
-* `Effective Java`_, Item 18: Favor Composition over Inheritance, page 87-92.
-* `Refactoring to Patterns`_, Replace Conditional Logic with Strategy, page 129-143.
-* `Design Patterns Explained`_, Chapter 9: The Strategy Pattern, page 139-157.
-* `Refactoring Improving the Design of Existing Code`_, Chapter 9: Simplify Conditional Expressions, page 237-239.
-* `Refactoring Improving the Design of Existing Code`_, Introduce Parameter Object, page 295-299.
-* `A Study of The Fragile Base Class Problem`_.
-
 .. _Design Patterns Elements of Reusable Object-Oriented Software: http://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610
 .. _Head First Design Patterns: https://www.amazon.com/Head-First-Design-Patterns-Brain-Friendly-ebook/dp/B00AA36RZY
 .. _Design Patterns Explained: http://www.informit.com/store/design-patterns-explained-a-new-perspective-on-object-9780321247148
